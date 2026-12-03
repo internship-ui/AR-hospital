@@ -206,7 +206,7 @@ export const FALLBACK_DOCTORS: Doctor[] = [
     speciality: 'Orthopaedics & Trauma Surgery',
     departmentId: 'orthopaedics',
     departmentName: 'Orthopaedics',
-    qualification: 'MBBS, MS (Orthopaedics)',
+    qualification: 'MBBS, MS, FIAS, FIAP',
     experience: '13+ years experience',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     timing: '09:00 AM - 05:00 PM',
