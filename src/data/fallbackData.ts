@@ -217,6 +217,22 @@ export const FALLBACK_DOCTORS: Doctor[] = [
     languages: ['English', 'Kannada', 'Hindi']
   },
   {
+    id: 'doc-ortho-02',
+    name: 'Dr. Bharath Kumar M S',
+    speciality: 'Orthopaedics & Trauma Surgery',
+    departmentId: 'orthopaedics',
+    departmentName: 'Orthopaedics',
+    qualification: 'MBBS, MS (ORTHOPAEDICS)',
+    experience: 'Orthopaedic Surgeon',
+    availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    timing: '09:00 AM - 05:00 PM',
+    roomNumberPlaceholder: 'Orthopaedics OPD',
+    image: './dr-bharath-kumar-ms.png',
+    about: 'Orthopaedic specialist dedicated to fracture care, joint disorders, sports injuries, and musculoskeletal rehabilitation.',
+    isVerifiedPlaceholder: true,
+    languages: ['English', 'Kannada', 'Hindi']
+  },
+  {
     id: 'doc-surg-01',
     name: 'Dr. Lokesh',
     speciality: 'General & Laparoscopic Surgery',
