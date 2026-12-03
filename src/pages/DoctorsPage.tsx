@@ -212,10 +212,12 @@ export const DoctorsPage: React.FC<DoctorsPageProps> = ({
                     </div>
 
                     {/* Experience */}
-                    <div className="flex items-center space-x-2 text-xs">
-                      <Briefcase className="w-4 h-4 text-hospital-maroon-700 flex-shrink-0" />
-                      <span className="font-semibold text-slate-700">{doc.experience}</span>
-                    </div>
+                    {doc.experience && (
+                      <div className="flex items-center space-x-2 text-xs">
+                        <Briefcase className="w-4 h-4 text-hospital-maroon-700 flex-shrink-0" />
+                        <span className="font-semibold text-slate-700">{doc.experience}</span>
+                      </div>
+                    )}
 
                     {/* Location Suite */}
                     <div className="flex items-center space-x-2 text-xs">
@@ -320,13 +322,15 @@ export const DoctorsPage: React.FC<DoctorsPageProps> = ({
                   </div>
                 </div>
 
-                <div className="flex items-center space-x-2 pt-1 border-t border-hospital-pink-100">
-                  <Briefcase className="w-4 h-4 text-hospital-maroon-700 flex-shrink-0" />
-                  <div>
-                    <span className="font-bold text-slate-700">Experience: </span>
-                    <span className="text-slate-600">{activeDoctorModal.experience}</span>
+                {activeDoctorModal.experience && (
+                  <div className="flex items-center space-x-2 pt-1 border-t border-hospital-pink-100">
+                    <Briefcase className="w-4 h-4 text-hospital-maroon-700 flex-shrink-0" />
+                    <div>
+                      <span className="font-bold text-slate-700">Experience: </span>
+                      <span className="text-slate-600">{activeDoctorModal.experience}</span>
+                    </div>
                   </div>
-                </div>
+                )}
 
                 <div className="flex items-center space-x-2 pt-1 border-t border-hospital-pink-100">
                   <MapPin className="w-4 h-4 text-hospital-maroon-700 flex-shrink-0" />
