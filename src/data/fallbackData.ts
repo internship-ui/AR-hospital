@@ -207,11 +207,11 @@ export const FALLBACK_DOCTORS: Doctor[] = [
     departmentId: 'orthopaedics',
     departmentName: 'Orthopaedics',
     qualification: 'MBBS, MS (Orthopaedics)',
-    experience: 'Orthopaedic Surgeon',
+    experience: '13+ years experience',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     timing: '09:00 AM - 05:00 PM',
     roomNumberPlaceholder: 'Orthopaedics OPD',
-    image: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80',
+    image: './dr-madhuram-chowdry.png',
     about: 'Specialist in complex fracture care, arthritic joint management, sports injuries, and orthopedic rehabilitation.',
     isVerifiedPlaceholder: true,
     languages: ['English', 'Kannada', 'Hindi']
