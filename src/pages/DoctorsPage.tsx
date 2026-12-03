@@ -21,6 +21,14 @@ interface DoctorsPageProps {
   onNavigate?: (page: PageRoute) => void;
 }
 
+const HIDDEN_DOCTOR_IDS = new Set([
+  'doc-omfs-02',  // Dr. Lakshith Biddappa
+  'doc-neuro-01', // Dr. Punith
+  'doc-uro-01',   // Dr. Kiran Shetty
+  'doc-gyn-02',   // Dr. Geetha
+  'doc-gm-01',    // Dr. Jaishankar
+]);
+
 export const DoctorsPage: React.FC<DoctorsPageProps> = ({
   doctors,
   departments,
@@ -31,8 +39,10 @@ export const DoctorsPage: React.FC<DoctorsPageProps> = ({
   const [searchQuery, setSearchQuery] = useState('');
   const [activeDoctorModal, setActiveDoctorModal] = useState<Doctor | null>(null);
 
+  const visibleDoctors = doctors.filter((doc) => !HIDDEN_DOCTOR_IDS.has(doc.id));
+
   // Filter doctors based on department dropdown and text search
-  const filteredDoctors = doctors.filter((doc) => {
+  const filteredDoctors = visibleDoctors.filter((doc) => {
     const matchesDept = selectedDepartment === 'all' || doc.departmentId === selectedDepartment;
     const matchesSearch = 
       doc.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -115,7 +125,7 @@ export const DoctorsPage: React.FC<DoctorsPageProps> = ({
                   : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
               }`}
             >
-              All Specialists ({doctors.length})
+              All Specialists ({visibleDoctors.length})
             </button>
             {departments.slice(0, 7).map((dept) => (
               <button
