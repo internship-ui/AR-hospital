@@ -471,6 +471,22 @@ export const FALLBACK_DOCTORS: Doctor[] = [
     about: 'Expert in endoscopic sinus assessment, microsurgical ear procedures, balance and hearing assessments, and pediatric ENT.',
     isVerifiedPlaceholder: true,
     languages: ['English', 'Kannada', 'Hindi']
+  },
+  {
+    id: 'doc-card-01',
+    name: 'Dr. Umesh',
+    speciality: 'Interventional Cardiologist',
+    departmentId: 'cardiology',
+    departmentName: 'Cardiology',
+    qualification: 'MD, DNB, DrNB Cardiology',
+    experience: '8+ years post MD',
+    availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    timing: '09:00 AM - 05:00 PM',
+    roomNumberPlaceholder: 'Cardiology OPD',
+    image: './dr-umesh.png',
+    about: 'Experienced Interventional Cardiologist dedicated to comprehensive cardiac evaluation, coronary interventions, and heart care.',
+    isVerifiedPlaceholder: true,
+    languages: ['English', 'Kannada', 'Hindi']
   }
 ];
 export const FALLBACK_SERVICES: HospitalService[] = [
