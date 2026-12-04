@@ -27,7 +27,7 @@ export const FALLBACK_HOSPITAL_INFO: HospitalInfo = {
     visitingHours: '11:00 AM - 01:00 PM & 05:00 PM - 07:00 PM Daily'
   },
   statisticsPlaceholders: {
-    beds: '150+ Inpatient Beds [Capacity Placeholder]',
+    beds: '30+ Inpatient Beds [Capacity Placeholder]',
     specialities: '14 Clinical Departments',
     verifiedDoctors: '25+ Medical Specialists [Staffing Placeholder]',
     satisfactionRatePlaceholder: 'Patient-First Quality Healthcare [Rating Placeholder]'
