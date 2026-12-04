@@ -101,7 +101,7 @@ export const FALLBACK_DEPARTMENTS: Department[] = [
     description: 'Diagnosis and surgical treatment of facial bone fractures, maxillofacial trauma, cysts, TMJ disorders, and surgical tooth extractions.',
     iconName: 'Smile',
     image: DEPARTMENT_IMAGES['omfs-surgery'] || './departments/omfs-surgery.png',
-    headOfDepartment: 'Dr. Adarsh Chowdry & Dr. Lakshith Biddappa',
+    headOfDepartment: 'Dr. Adarsh Chowdry',
     keyTreatments: ['Dental Implant Surgery', 'Jaw Correction Surgery', 'Wisdom Tooth Removal', 'Facial Trauma and Fracture Treatment'],
     bedCountPlaceholder: 'Dedicated OT Slots',
     isVerified: true
