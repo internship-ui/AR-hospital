@@ -166,7 +166,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <div className="text-xs font-semibold text-slate-500">Beds Capacity</div>
                 </div>
                 <div className="p-3 bg-white/90 rounded-2xl border border-emerald-100 shadow-sm text-center lg:text-left hover:shadow-card transition-shadow">
-                  <div className="text-2xl font-black text-emerald-600">100%</div>
+                  <div className="text-2xl font-black text-emerald-600">99%</div>
                   <div className="text-xs font-semibold text-slate-500">Care Quality</div>
                 </div>
               </div>
