@@ -203,7 +203,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, hospitalInfo }) => {
                     rel="noopener noreferrer"
                     title="AR Hospital on Facebook"
                     aria-label="Facebook"
-                    className="p-2 rounded-lg bg-slate-800 hover:bg-hospital-maroon-700 text-slate-300 hover:text-white transition-colors border border-slate-700"
+                    className="w-9 h-9 rounded-lg bg-[#1877F2] hover:brightness-110 hover:scale-105 text-white flex items-center justify-center transition-all shadow-md"
                   >
                     <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
@@ -216,7 +216,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, hospitalInfo }) => {
                     rel="noopener noreferrer"
                     title="AR Hospital on Instagram"
                     aria-label="Instagram"
-                    className="p-2 rounded-lg bg-slate-800 hover:bg-hospital-maroon-700 text-slate-300 hover:text-white transition-colors border border-slate-700"
+                    style={{ background: 'linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)' }}
+                    className="w-9 h-9 rounded-lg hover:brightness-110 hover:scale-105 text-white flex items-center justify-center transition-all shadow-md"
                   >
                     <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
@@ -230,9 +231,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, hospitalInfo }) => {
                       rel="noopener noreferrer"
                       title="Chat with AR Hospital on WhatsApp"
                       aria-label="WhatsApp"
-                      className="px-3 py-2 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white transition-colors border border-emerald-500/30 flex items-center space-x-1.5 text-xs font-semibold"
+                      className="h-9 px-3.5 rounded-lg bg-[#25D366] hover:bg-[#1ebe5d] hover:scale-105 text-white transition-all shadow-md flex items-center space-x-1.5 text-xs font-bold"
                     >
-                      <MessageCircle className="w-4 h-4" />
+                      <svg className="w-4 h-4 fill-current flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.82 14.12c-.25.7-1.44 1.33-1.99 1.41-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.34.08.12.08.7-.17 1.4z" />
+                      </svg>
                       <span>WhatsApp</span>
                     </a>
                   )}

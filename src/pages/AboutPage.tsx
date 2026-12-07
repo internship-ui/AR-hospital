@@ -207,7 +207,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, hospitalInfo }
                 {/* Stylized Quote Statement */}
                 <div className="relative p-6 rounded-2xl bg-gradient-to-br from-hospital-pink-50/70 via-white to-rose-50/40 border border-hospital-pink-200/80 shadow-sm">
                   <Quote className="w-8 h-8 text-hospital-maroon-300 mb-2 rotate-180" />
-                  <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed italic">
+                  <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed italic text-justify sm:text-left">
                     "To provide patient-centered, accessible, and high-quality healthcare services that alleviate illness, protect community health, and nurture healing through advanced medicine and heartfelt compassion."
                   </p>
                 </div>
@@ -284,7 +284,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, hospitalInfo }
                 {/* Stylized Quote Statement */}
                 <div className="relative p-6 rounded-2xl bg-gradient-to-br from-rose-50/70 via-white to-hospital-pink-50/40 border border-rose-200/80 shadow-sm">
                   <Quote className="w-8 h-8 text-rose-300 mb-2 rotate-180" />
-                  <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed italic">
+                  <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed italic text-justify sm:text-left">
                     "To stand as a recognized benchmark in healthcare by consistently modernizing clinical protocols, fostering clinical trust, and improving the quality of life for every individual entrusted to our care."
                   </p>
                 </div>

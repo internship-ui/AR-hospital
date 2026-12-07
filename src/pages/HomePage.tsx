@@ -127,7 +127,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </h1>
 
               {/* Description */}
-              <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+              <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal text-justify sm:text-left">
                 Welcome to <strong>AR Hospital (Healing Hands)</strong>. Delivering round-the-clock clinical excellence, 24/7 Emergency & Trauma, Intensive Care (ICU), automated laboratory, in-house pharmacy, and dedicated specialists across 14 departments.
               </p>
 
@@ -298,7 +298,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               Compassionate Care, Clinical Rigour & Modern Medical Standards
             </h2>
 
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed text-justify sm:text-left">
               AR Hospital is established with a clear mission: to provide dependable, ethical, and high-quality healthcare to every patient. Our hospital integrates primary care, surgical disciplines, super-speciality departments, and 24/7 critical intensive care under one roof.
             </p>
 
@@ -720,7 +720,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
 
               {/* Biography */}
-              <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
+              <div className="space-y-4 text-sm text-slate-600 leading-relaxed text-justify sm:text-left">
                 <p>
                   Dr. Madhuram Chowdry is the founder of AR Hospital and an orthopaedic specialist committed to providing compassionate, patient-focused healthcare. With qualifications in medicine and orthopaedics, he focuses on supporting patients with bone, joint, and musculoskeletal conditions.
                 </p>
