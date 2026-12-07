@@ -71,8 +71,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Quick Info & Action Badges */}
-          <div className="flex items-center space-x-3 lg:space-x-5 text-slate-300">
-            <div className="hidden lg:flex items-center">
+          <div className="hidden lg:flex items-center space-x-6 text-slate-300">
+            <div className="flex items-center">
               <MapPin className="w-3.5 h-3.5 mr-1.5 text-hospital-pink-200" />
               <a
                 href={hospitalInfo.address.directionsUrl}
@@ -84,60 +84,27 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {hospitalInfo.address.streetPlaceholder}
               </a>
             </div>
-
-            {/* Social & WhatsApp Direct Links */}
-            <div className="flex items-center space-x-2">
+            {hospitalInfo.contact.whatsAppEnabled && (
               <a
-                href={hospitalInfo.socialLinks?.facebook || 'https://www.facebook.com/share/1FhwFrDkZk/'}
+                href={`https://wa.me/${hospitalInfo.contact.whatsAppNumberPlaceholder}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                title="AR Hospital on Facebook"
-                aria-label="Facebook"
-                className="p-1.5 rounded-full bg-white/10 hover:bg-white/25 text-hospital-pink-100 hover:text-white transition-colors"
+                className="flex items-center text-emerald-300 hover:text-white transition-colors"
               >
-                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
-                </svg>
+                <MessageCircle className="w-3.5 h-3.5 mr-1" />
+                <span>WhatsApp Enquiry</span>
               </a>
-
-              <a
-                href={hospitalInfo.socialLinks?.instagram || 'https://www.instagram.com/ar_hospital_mysuru'}
-                target="_blank"
-                rel="noopener noreferrer"
-                title="AR Hospital on Instagram"
-                aria-label="Instagram"
-                className="p-1.5 rounded-full bg-white/10 hover:bg-white/25 text-hospital-pink-100 hover:text-white transition-colors"
-              >
-                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
-                </svg>
-              </a>
-
-              {hospitalInfo.contact.whatsAppEnabled && (
-                <a
-                  href={`https://wa.me/${hospitalInfo.contact.whatsAppNumberPlaceholder}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="Chat with AR Hospital on WhatsApp"
-                  aria-label="WhatsApp"
-                  className="p-1.5 rounded-full bg-emerald-500/20 hover:bg-emerald-500/35 text-emerald-300 hover:text-white transition-colors flex items-center space-x-1"
-                >
-                  <MessageCircle className="w-3.5 h-3.5" />
-                  <span className="hidden xl:inline text-[11px] font-semibold pr-1">WhatsApp</span>
-                </a>
-              )}
-            </div>
-
+            )}
             <button
               onClick={onOpenTrackModal}
-              className="hidden lg:flex items-center bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded transition-colors text-[11px] font-medium"
+              className="flex items-center bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded transition-colors text-[11px] font-medium"
             >
               <Search className="w-3 h-3 mr-1 text-hospital-pink-200" />
               Track Appointment
             </button>
             <button
               onClick={() => handleLinkClick('admin')}
-              className="hidden lg:flex text-slate-400 hover:text-white text-[11px] items-center transition-colors"
+              className="text-slate-400 hover:text-white text-[11px] flex items-center transition-colors"
               title="Staff & Administration Dashboard"
             >
               <ShieldCheck className="w-3 h-3 mr-1" />

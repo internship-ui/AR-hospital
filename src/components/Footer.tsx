@@ -8,7 +8,8 @@ import {
   Calendar,
   ShieldCheck,
   ChevronRight,
-  Heart
+  Heart,
+  MessageCircle
 } from 'lucide-react';
 import { PageRoute, HospitalInfo } from '../types';
 import hospitalLogo from '../assets/ar-hospital-logo.png';
@@ -189,9 +190,52 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, hospitalInfo }) => {
                 </a>
               </div>
 
-              <div className="pt-2 border-t border-slate-800/80 space-y-1.5">
+              <div className="pt-2 border-t border-slate-800/80 space-y-3">
                 <div className="text-[11px] text-slate-400">
                   Emergency, ICU & Pharmacy open 24/7 round-the-clock.
+                </div>
+
+                {/* Social & WhatsApp Direct Links */}
+                <div className="flex items-center space-x-2.5 pt-1">
+                  <a
+                    href={hospitalInfo.socialLinks?.facebook || 'https://www.facebook.com/share/1FhwFrDkZk/'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="AR Hospital on Facebook"
+                    aria-label="Facebook"
+                    className="p-2 rounded-lg bg-slate-800 hover:bg-hospital-maroon-700 text-slate-300 hover:text-white transition-colors border border-slate-700"
+                  >
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                    </svg>
+                  </a>
+
+                  <a
+                    href={hospitalInfo.socialLinks?.instagram || 'https://www.instagram.com/ar_hospital_mysuru'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="AR Hospital on Instagram"
+                    aria-label="Instagram"
+                    className="p-2 rounded-lg bg-slate-800 hover:bg-hospital-maroon-700 text-slate-300 hover:text-white transition-colors border border-slate-700"
+                  >
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z" />
+                    </svg>
+                  </a>
+
+                  {hospitalInfo.contact.whatsAppEnabled && (
+                    <a
+                      href={`https://wa.me/${hospitalInfo.contact.whatsAppNumberPlaceholder}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="Chat with AR Hospital on WhatsApp"
+                      aria-label="WhatsApp"
+                      className="px-3 py-2 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white transition-colors border border-emerald-500/30 flex items-center space-x-1.5 text-xs font-semibold"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      <span>WhatsApp</span>
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
