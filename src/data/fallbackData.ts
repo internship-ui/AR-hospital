@@ -33,7 +33,7 @@ export const FALLBACK_HOSPITAL_INFO: HospitalInfo = {
     satisfactionRatePlaceholder: 'Patient-First Quality Healthcare [Rating Placeholder]'
   },
   socialLinks: {
-    facebook: 'https://www.facebook.com/share/1FhwFrDkZk/',
+    facebook: 'https://www.facebook.com/p/A-R-Hospital-Mysuru-61582836706001/',
     twitter: 'https://twitter.com',
     linkedin: 'https://linkedin.com',
     instagram: 'https://www.instagram.com/ar_hospital_mysuru'

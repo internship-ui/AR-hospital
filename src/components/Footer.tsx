@@ -198,7 +198,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, hospitalInfo }) => {
                 {/* Social & WhatsApp Direct Links */}
                 <div className="flex items-center space-x-2.5 pt-1">
                   <a
-                    href={hospitalInfo.socialLinks?.facebook || 'https://www.facebook.com/share/1FhwFrDkZk/'}
+                    href={hospitalInfo.socialLinks?.facebook || 'https://www.facebook.com/p/A-R-Hospital-Mysuru-61582836706001/'}
                     target="_blank"
                     rel="noopener noreferrer"
                     title="AR Hospital on Facebook"
