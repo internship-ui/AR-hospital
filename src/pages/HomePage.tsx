@@ -571,11 +571,11 @@ export const HomePage: React.FC<HomePageProps> = ({
               key={doc.id}
               className="bg-white rounded-3xl border border-slate-200/80 hover:border-hospital-maroon-300 shadow-card hover:shadow-card-hover transition-all duration-300 overflow-hidden flex flex-col group"
             >
-              <div className="relative aspect-square overflow-hidden bg-slate-100">
+              <div className="relative aspect-[4/5] sm:aspect-square overflow-hidden bg-slate-100">
                 <img
                   src={getAssetUrl(doc.image)}
                   alt={doc.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80';
                   }}
@@ -790,7 +790,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <img
                     src={doctorMadhuram}
                     alt="Dr. Madhuram Chowdry — Founder & Orthopaedic Specialist, AR Hospital"
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = './dr-madhuram-chowdry.png';
                     }}
@@ -803,8 +803,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                   </div>
                 </div>
 
-                {/* Floating credential badge */}
-                <div className="absolute -left-6 top-10 bg-white rounded-2xl shadow-xl border border-rose-100 px-4 py-3 flex items-center space-x-2 animate-float">
+                {/* Floating credential badge (hidden on mobile to avoid covering doctor's face) */}
+                <div className="hidden sm:flex absolute -left-6 top-10 bg-white rounded-2xl shadow-xl border border-rose-100 px-4 py-3 items-center space-x-2 animate-float">
                   <div className="w-9 h-9 rounded-full bg-[#820141]/10 flex items-center justify-center flex-shrink-0">
                     <GraduationCap className="w-5 h-5 text-[#820141]" />
                   </div>
@@ -814,8 +814,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                   </div>
                 </div>
 
-                {/* Floating stars badge */}
-                <div className="absolute -right-5 top-1/2 -translate-y-1/2 bg-[#820141] text-white rounded-2xl shadow-xl px-4 py-3 flex flex-col items-center animate-float" style={{animationDelay:'1.5s'}}>
+                {/* Floating stars badge (hidden on mobile to keep portrait clean) */}
+                <div className="hidden sm:flex absolute -right-5 top-1/2 -translate-y-1/2 bg-[#820141] text-white rounded-2xl shadow-xl px-4 py-3 flex-col items-center animate-float" style={{animationDelay:'1.5s'}}>
                   <div className="flex space-x-0.5">
                     {[...Array(5)].map((_, i) => <Star key={i} className="w-3 h-3 fill-rose-300 text-rose-300" />)}
                   </div>
