@@ -602,7 +602,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
                 <button
                   onClick={() => onSelectDoctorForBooking(doc.id, doc.departmentId)}
-                  className="w-full py-2.5 rounded-xl bg-hospital-pink-50 hover:bg-gradient-to-r hover:from-hospital-maroon-600 hover:to-hospital-maroon-700 hover:text-white text-hospital-maroon-700 text-xs font-bold transition-all flex items-center justify-center space-x-1.5 shadow-sm"
+                  className="w-full py-2.5 rounded-xl bg-gradient-to-r from-hospital-maroon-600 to-hospital-pink-500 hover:from-hospital-maroon-700 hover:to-hospital-pink-600 text-white text-xs font-bold transition-all flex items-center justify-center space-x-1.5 shadow-soft-maroon hover:shadow-card-hover"
                 >
                   <Calendar className="w-3.5 h-3.5" />
                   <span>Book Appointment</span>
